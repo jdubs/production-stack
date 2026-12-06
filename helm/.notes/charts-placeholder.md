@@ -1,0 +1,1 @@
+Dependencies are disabled in this deployment (kube-prometheus-stack, prometheus-adapter, k8s-aibom gate conditions are false in values). The placeholder subcharts satisfy helm dependency resolution without vendoring ~100MB of upstream tarballs. If you enable any condition, run: helm dependency update.

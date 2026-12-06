@@ -1,0 +1,4 @@
+apiVersion: v2
+name: k8s-aibom
+version: 1.5.1
+description: placeholder (disabled)
